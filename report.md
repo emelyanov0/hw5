@@ -189,4 +189,4 @@ HTTP/1.1 200 OK
 
 GitHub Copilot Chat в VS Code, режим Agent. Подключение: HTTP `http://127.0.0.1:8000/mcp` к контейнеру Docker Desktop.
 
-![Вопрос, вызов lookup_club_room с аргументом orbit, результат и ответ ассистента](mcp_demo.png)
+![Вопрос, вызов lookup_club_room с аргументом orbit, результат и ответ ассистента](mcp_demo.webp)
